@@ -1,0 +1,31 @@
+# Vacuum Cleaning Agent
+# 1 represents Clean and 0 represents Dirty
+rooms = [0, 1, 0, 0, 1]
+print("Initial Room Status:", rooms)
+for i in range(len(rooms)):
+
+    if rooms[i] == 0:
+        print("Room", i + 1, "is Dirty")
+        print("Cleaning Room", i + 1)
+        rooms[i] = 1
+
+    else:
+        print("Room", i + 1, "is already Clean")
+
+print("\nFinal Room Status:", rooms)
+print("All rooms are Clean!")
+
+#OUTPUT
+Initial Room Status: [0, 1, 0, 0, 1]
+
+Room 1 is Dirty
+Cleaning Room 1
+Room 2 is already Clean
+Room 3 is Dirty
+Cleaning Room 3
+Room 4 is Dirty
+Cleaning Room 4
+Room 5 is already Clean
+
+Final Room Status: [1, 1, 1, 1, 1]
+All rooms are Clean!
